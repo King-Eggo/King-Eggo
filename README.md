@@ -16,5 +16,5 @@ Building, breaking, and securing networks & systems.
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠐⠺⢛⣶⣞⡫⠋⠀⠀⠀⠀⠀⠀⠀</pre>
 
 <!-- QUOTE_START -->
-> "Like Getting Into A Bleeding Competition With A Blood Bank." — *Richard Branson*
+> "God Does Not Play Dice." — *Albert Einstein*
 <!-- QUOTE_END -->
