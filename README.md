@@ -16,5 +16,5 @@ Building, breaking, and securing networks & systems.
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠐⠺⢛⣶⣞⡫⠋⠀⠀⠀⠀⠀⠀⠀</pre>
 
 <!-- QUOTE_START -->
-> "God Does Not Play Dice." — *Albert Einstein*
+> "A Person Who Won'T Read Has No Advantage Over One Who Can'T Read." — *Mark Twain*
 <!-- QUOTE_END -->
