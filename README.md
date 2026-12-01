@@ -16,5 +16,5 @@ Building, breaking, and securing networks & systems.
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠐⠺⢛⣶⣞⡫⠋⠀⠀⠀⠀⠀⠀⠀</pre>
 
 <!-- QUOTE_START -->
-> "A Person Who Won'T Read Has No Advantage Over One Who Can'T Read." — *Mark Twain*
+> "Have an earnestness for death and you will have life." — *Abu Bakr (R.A)*
 <!-- QUOTE_END -->
