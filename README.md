@@ -16,5 +16,5 @@ Building, breaking, and securing networks & systems.
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠐⠺⢛⣶⣞⡫⠋⠀⠀⠀⠀⠀⠀⠀</pre>
 
 <!-- QUOTE_START -->
-> "Have an earnestness for death and you will have life." — *Abu Bakr (R.A)*
+> "Once your mind stretches to a new level it never goes back to its original dimension." — *Abdul Kalam*
 <!-- QUOTE_END -->
