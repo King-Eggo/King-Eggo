@@ -16,5 +16,5 @@ Building, breaking, and securing networks & systems.
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠐⠺⢛⣶⣞⡫⠋⠀⠀⠀⠀⠀⠀⠀</pre>
 
 <!-- QUOTE_START -->
-> "Once your mind stretches to a new level it never goes back to its original dimension." — *Abdul Kalam*
+> "In Music The Passions Enjoy Themselves." — *Friedrich Nietzsche*
 <!-- QUOTE_END -->
