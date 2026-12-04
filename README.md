@@ -16,5 +16,5 @@ Building, breaking, and securing networks & systems.
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠐⠺⢛⣶⣞⡫⠋⠀⠀⠀⠀⠀⠀⠀</pre>
 
 <!-- QUOTE_START -->
-> "In Music The Passions Enjoy Themselves." — *Friedrich Nietzsche*
+> "Microsoft Is Not About Greed. It'S About Innovation And Fairness." — *Bill Gates*
 <!-- QUOTE_END -->
