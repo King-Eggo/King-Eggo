@@ -16,5 +16,5 @@ Building, breaking, and securing networks & systems.
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠐⠺⢛⣶⣞⡫⠋⠀⠀⠀⠀⠀⠀⠀</pre>
 
 <!-- QUOTE_START -->
-> "Microsoft Is Not About Greed. It'S About Innovation And Fairness." — *Bill Gates*
+> "You Cannot Escape The Responsibility Of Tomorrow By Evading It Today." — *Abraham Lincoln*
 <!-- QUOTE_END -->
