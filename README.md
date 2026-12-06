@@ -16,5 +16,5 @@ Building, breaking, and securing networks & systems.
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠐⠺⢛⣶⣞⡫⠋⠀⠀⠀⠀⠀⠀⠀</pre>
 
 <!-- QUOTE_START -->
-> "You Cannot Escape The Responsibility Of Tomorrow By Evading It Today." — *Abraham Lincoln*
+> "Through love, all pain will turn to medicine." — *Rumi*
 <!-- QUOTE_END -->
