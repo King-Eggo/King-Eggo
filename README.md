@@ -16,5 +16,5 @@ Building, breaking, and securing networks & systems.
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠐⠺⢛⣶⣞⡫⠋⠀⠀⠀⠀⠀⠀⠀</pre>
 
 <!-- QUOTE_START -->
-> "Through love, all pain will turn to medicine." — *Rumi*
+> "If a sheep dies on the shore of the Euphrates I fear lest Allah ask me to account for it on the Day of Resurrection." — *Umar ibn Al-Khattāb (R.A)*
 <!-- QUOTE_END -->
