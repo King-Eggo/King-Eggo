@@ -16,5 +16,5 @@ Building, breaking, and securing networks & systems.
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠐⠺⢛⣶⣞⡫⠋⠀⠀⠀⠀⠀⠀⠀</pre>
 
 <!-- QUOTE_START -->
-> "If a sheep dies on the shore of the Euphrates I fear lest Allah ask me to account for it on the Day of Resurrection." — *Umar ibn Al-Khattāb (R.A)*
+> "Derivatives Are Financial Weapons Of Mass Destruction." — *Warren Buffett*
 <!-- QUOTE_END -->
