@@ -16,5 +16,5 @@ Building, breaking, and securing networks & systems.
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠐⠺⢛⣶⣞⡫⠋⠀⠀⠀⠀⠀⠀⠀</pre>
 
 <!-- QUOTE_START -->
-> "Derivatives Are Financial Weapons Of Mass Destruction." — *Warren Buffett*
+> "I Want You To Be Concerned About Your Next Door Neighbor. Do You Know Your Next Door Neighbor?" — *Mother Teresa*
 <!-- QUOTE_END -->
