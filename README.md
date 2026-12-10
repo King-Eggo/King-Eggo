@@ -16,5 +16,5 @@ Building, breaking, and securing networks & systems.
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠐⠺⢛⣶⣞⡫⠋⠀⠀⠀⠀⠀⠀⠀</pre>
 
 <!-- QUOTE_START -->
-> "I Want You To Be Concerned About Your Next Door Neighbor. Do You Know Your Next Door Neighbor?" — *Mother Teresa*
+> "On every dishonest man, there are two watchmen, his possessions, and his way of living." — *Umar ibn Al-Khattāb (R.A)*
 <!-- QUOTE_END -->
