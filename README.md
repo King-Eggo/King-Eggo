@@ -16,5 +16,5 @@ Building, breaking, and securing networks & systems.
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠐⠺⢛⣶⣞⡫⠋⠀⠀⠀⠀⠀⠀⠀</pre>
 
 <!-- QUOTE_START -->
-> "On every dishonest man, there are two watchmen, his possessions, and his way of living." — *Umar ibn Al-Khattāb (R.A)*
+> "The Earth is the most powerful and energetic planet." — *Abdul Kalam*
 <!-- QUOTE_END -->
