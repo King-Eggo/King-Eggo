@@ -16,5 +16,5 @@ Building, breaking, and securing networks & systems.
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠐⠺⢛⣶⣞⡫⠋⠀⠀⠀⠀⠀⠀⠀</pre>
 
 <!-- QUOTE_START -->
-> "The Earth is the most powerful and energetic planet." — *Abdul Kalam*
+> "If you are born with fame, it is an accident. If you die with fame, it is an achievement." — *Abdul Kalam*
 <!-- QUOTE_END -->
