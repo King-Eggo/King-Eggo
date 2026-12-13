@@ -16,5 +16,5 @@ Building, breaking, and securing networks & systems.
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠐⠺⢛⣶⣞⡫⠋⠀⠀⠀⠀⠀⠀⠀</pre>
 
 <!-- QUOTE_START -->
-> "If you are born with fame, it is an accident. If you die with fame, it is an achievement." — *Abdul Kalam*
+> "Nothing Says Holidays, Like A Cheese Log." — *Ellen DeGeneres*
 <!-- QUOTE_END -->
