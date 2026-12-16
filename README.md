@@ -16,5 +16,5 @@ Building, breaking, and securing networks & systems.
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠐⠺⢛⣶⣞⡫⠋⠀⠀⠀⠀⠀⠀⠀</pre>
 
 <!-- QUOTE_START -->
-> "Elegance Does Not Consist In Putting On A New Dress." — *Coco Chanel*
+> "You Can Have No Dominion Greater Or Less Than That Over Yourself." — *Leonardo Da Vinci*
 <!-- QUOTE_END -->
