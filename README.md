@@ -16,5 +16,5 @@ Building, breaking, and securing networks & systems.
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠐⠺⢛⣶⣞⡫⠋⠀⠀⠀⠀⠀⠀⠀</pre>
 
 <!-- QUOTE_START -->
-> "Truly great people in history never wanted to be great for themselves. All they wanted was the chance to do good for others and be close to God." — *Muhammad Ali*
+> "No man can have anything better after faith than a woman of righteous character, loving and child-bearing. And no man can have anything worse after unbelief than a sharp-tongued woman of bad character." — *Umar ibn Al-Khattāb (R.A)*
 <!-- QUOTE_END -->
