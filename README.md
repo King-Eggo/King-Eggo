@@ -16,5 +16,5 @@ Building, breaking, and securing networks & systems.
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠐⠺⢛⣶⣞⡫⠋⠀⠀⠀⠀⠀⠀⠀</pre>
 
 <!-- QUOTE_START -->
-> "No man can have anything better after faith than a woman of righteous character, loving and child-bearing. And no man can have anything worse after unbelief than a sharp-tongued woman of bad character." — *Umar ibn Al-Khattāb (R.A)*
+> "It Is Better To Remain Silent And Be Thought A Fool Than To Open One'S Mouth And Remove All Doubt." — *Abraham Lincoln*
 <!-- QUOTE_END -->
