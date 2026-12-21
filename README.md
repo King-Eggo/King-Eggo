@@ -16,5 +16,5 @@ Building, breaking, and securing networks & systems.
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠐⠺⢛⣶⣞⡫⠋⠀⠀⠀⠀⠀⠀⠀</pre>
 
 <!-- QUOTE_START -->
-> "Do not put off today's work for tomorrow." — *Umar ibn Al-Khattāb (R.A)*
+> "What regresses, never progresses." — *Umar ibn Al-Khattāb (R.A)*
 <!-- QUOTE_END -->
