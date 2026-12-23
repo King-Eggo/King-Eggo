@@ -16,5 +16,5 @@ Building, breaking, and securing networks & systems.
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠐⠺⢛⣶⣞⡫⠋⠀⠀⠀⠀⠀⠀⠀</pre>
 
 <!-- QUOTE_START -->
-> "To be able to give away riches is mandatory if you wish to possess them. This is the only way that you will be truly rich." — *Muhammad Ali*
+> "There is a voice that doesn't use words. Listen." — *Rumi*
 <!-- QUOTE_END -->
