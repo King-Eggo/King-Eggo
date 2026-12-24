@@ -16,5 +16,5 @@ Building, breaking, and securing networks & systems.
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠐⠺⢛⣶⣞⡫⠋⠀⠀⠀⠀⠀⠀⠀</pre>
 
 <!-- QUOTE_START -->
-> "There is a voice that doesn't use words. Listen." — *Rumi*
+> "Creativity is the key to success in the future, and primary education is where teachers can bring creativity in children at that level." — *Abdul Kalam*
 <!-- QUOTE_END -->
