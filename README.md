@@ -16,5 +16,5 @@ Building, breaking, and securing networks & systems.
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠐⠺⢛⣶⣞⡫⠋⠀⠀⠀⠀⠀⠀⠀</pre>
 
 <!-- QUOTE_START -->
-> "Creativity is the key to success in the future, and primary education is where teachers can bring creativity in children at that level." — *Abdul Kalam*
+> "Be active! Take on responsibility! Work for the things you believe in. If you do not, you are surrendering your fate to others." — *Abdul Kalam*
 <!-- QUOTE_END -->
