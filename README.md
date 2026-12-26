@@ -16,5 +16,5 @@ Building, breaking, and securing networks & systems.
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠐⠺⢛⣶⣞⡫⠋⠀⠀⠀⠀⠀⠀⠀</pre>
 
 <!-- QUOTE_START -->
-> "Be active! Take on responsibility! Work for the things you believe in. If you do not, you are surrendering your fate to others." — *Abdul Kalam*
+> "Stop acting so small. You are the universe in ecstatic motion." — *Rumi*
 <!-- QUOTE_END -->
