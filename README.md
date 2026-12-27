@@ -16,5 +16,5 @@ Building, breaking, and securing networks & systems.
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠐⠺⢛⣶⣞⡫⠋⠀⠀⠀⠀⠀⠀⠀</pre>
 
 <!-- QUOTE_START -->
-> "Stop acting so small. You are the universe in ecstatic motion." — *Rumi*
+> "I Am The Literary Equivalent Of A Big Mac And Fries." — *Stephen King*
 <!-- QUOTE_END -->
