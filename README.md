@@ -16,5 +16,5 @@ Building, breaking, and securing networks & systems.
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠐⠺⢛⣶⣞⡫⠋⠀⠀⠀⠀⠀⠀⠀</pre>
 
 <!-- QUOTE_START -->
-> "I Am The Literary Equivalent Of A Big Mac And Fries." — *Stephen King*
+> "Geologists Have A Saying - Rocks Remember." — *Neil Armstrong*
 <!-- QUOTE_END -->
