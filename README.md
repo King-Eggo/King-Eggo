@@ -16,5 +16,5 @@ Building, breaking, and securing networks & systems.
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠐⠺⢛⣶⣞⡫⠋⠀⠀⠀⠀⠀⠀⠀</pre>
 
 <!-- QUOTE_START -->
-> "Geologists Have A Saying - Rocks Remember." — *Neil Armstrong*
+> "If Everyone Is Moving Forward Together, Then Success Takes Care Of Itself." — *Henry Ford*
 <!-- QUOTE_END -->
