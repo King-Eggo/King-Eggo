@@ -16,5 +16,5 @@ Building, breaking, and securing networks & systems.
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠐⠺⢛⣶⣞⡫⠋⠀⠀⠀⠀⠀⠀⠀</pre>
 
 <!-- QUOTE_START -->
-> "If Everyone Is Moving Forward Together, Then Success Takes Care Of Itself." — *Henry Ford*
+> "Microsoft Is Not About Greed. It'S About Innovation And Fairness." — *Bill Gates*
 <!-- QUOTE_END -->
