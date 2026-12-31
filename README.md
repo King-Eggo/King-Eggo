@@ -16,5 +16,5 @@ Building, breaking, and securing networks & systems.
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠐⠺⢛⣶⣞⡫⠋⠀⠀⠀⠀⠀⠀⠀</pre>
 
 <!-- QUOTE_START -->
-> "Microsoft Is Not About Greed. It'S About Innovation And Fairness." — *Bill Gates*
+> "People Ask The Difference Between A Leader And A Boss. The Leader Leads, And The Boss Drives." — *Theodore Roosevelt*
 <!-- QUOTE_END -->
