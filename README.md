@@ -16,5 +16,5 @@ Building, breaking, and securing networks & systems.
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠐⠺⢛⣶⣞⡫⠋⠀⠀⠀⠀⠀⠀⠀</pre>
 
 <!-- QUOTE_START -->
-> "People Ask The Difference Between A Leader And A Boss. The Leader Leads, And The Boss Drives." — *Theodore Roosevelt*
+> "Success Is A Personal Standard, Reaching For The Highest That Is In Us, Becoming All That We Can Be." — *Zig Ziglar*
 <!-- QUOTE_END -->
