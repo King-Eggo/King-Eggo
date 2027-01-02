@@ -16,5 +16,5 @@ Building, breaking, and securing networks & systems.
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠐⠺⢛⣶⣞⡫⠋⠀⠀⠀⠀⠀⠀⠀</pre>
 
 <!-- QUOTE_START -->
-> "Success Is A Personal Standard, Reaching For The Highest That Is In Us, Becoming All That We Can Be." — *Zig Ziglar*
+> "That's okay, I'm still the Greatest." — *Muhammad Ali*
 <!-- QUOTE_END -->
